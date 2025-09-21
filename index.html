@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>شركة النور للتقنية</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- رأس الصفحة -->
+    <header>
+      <div class="logo">شركة النور للتقنية</div>
+      <nav>
+        <ul>
+          <li><a href="#services">خدماتنا</a></li>
+          <li><a href="#about">من نحن</a></li>
+          <li><a href="#contact">تواصل معنا</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- قسم الترحيب -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>حلول تقنية مبتكرة لمستقبل أفضل</h1>
+        <p>نساعدك على تحقيق التحول الرقمي بخدمات برمجية متكاملة.</p>
+        <button onclick="scrollToSection('contact')">ابدأ الآن</button>
+      </div>
+    </section>
+
+    <!-- الخدمات -->
+    <section id="services" class="section">
+      <h2>خدماتنا</h2>
+      <div class="cards">
+        <div class="card">📱 تطبيقات الهواتف</div>
+        <div class="card">💻 مواقع الويب</div>
+        <div class="card">☁️ حلول سحابية</div>
+      </div>
+    </section>
+
+    <!-- من نحن -->
+    <section id="about" class="section about">
+      <h2>من نحن</h2>
+      <p>
+        نحن فريق متخصص في تطوير الحلول التقنية لتسهيل الأعمال وتعزيز الإنتاجية.
+        نقدم خبرة طويلة في تصميم المواقع، تطبيقات الهواتف، والاستشارات التقنية.
+      </p>
+    </section>
+
+    <!-- تواصل معنا -->
+    <section id="contact" class="section contact">
+      <h2>تواصل معنا</h2>
+      <form>
+        <input type="text" placeholder="اسمك" required />
+        <input type="email" placeholder="بريدك الإلكتروني" required />
+        <textarea placeholder="رسالتك" required></textarea>
+        <button type="submit">إرسال</button>
+      </form>
+    </section>
+
+    <!-- الفوتر -->
+    <footer>
+      <p>© 2025 شركة النور للتقنية. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script src="js.js"></script>
+  </body>
+</html>

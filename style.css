@@ -1,0 +1,145 @@
+/* خطوط عامة */
+body {
+  font-family: "Tahoma", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f4f6f9;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* رأس الصفحة */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: linear-gradient(45deg, #0a3d62, #3c6382);
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+header .logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+header ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+header a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+header a:hover {
+  color: #dcdde1;
+}
+
+/* القسم الترحيبي */
+.hero {
+  height: 90vh;
+  background: linear-gradient(135deg, #1e3799, #60a3bc);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+.hero h1 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.hero button {
+  padding: 12px 25px;
+  background: #0a3d62;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+.hero button:hover {
+  background: #3c6382;
+}
+
+/* الأقسام */
+.section {
+  padding: 60px 20px;
+  text-align: center;
+}
+.section h2 {
+  font-size: 28px;
+  margin-bottom: 30px;
+  color: #0a3d62;
+}
+
+/* الكروت */
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.card {
+  background: #fff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  width: 250px;
+  font-size: 18px;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-10px);
+  background: linear-gradient(135deg, #dcdde1, #ecf0f1);
+}
+
+/* قسم من نحن */
+.about p {
+  max-width: 700px;
+  margin: auto;
+  font-size: 18px;
+}
+
+/* تواصل معنا */
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  max-width: 500px;
+  margin: auto;
+}
+.contact input,
+.contact textarea {
+  padding: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 16px;
+}
+.contact button {
+  padding: 12px;
+  background: #1e3799;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.contact button:hover {
+  background: #3c6382;
+}
+
+/* الفوتر */
+footer {
+  background: #0a3d62;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
